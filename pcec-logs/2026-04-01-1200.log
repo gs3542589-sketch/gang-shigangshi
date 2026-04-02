@@ -1,0 +1,50 @@
+# PCEC 2026-04-01 12:00-18:00 周期
+
+## 触发时间
+15:38 GMT+8
+
+## 本周期重大发现：模型可用性危机
+
+### 背景
+用户反馈模型选择框大部分模型不可用，主动发起全面测试。
+
+### 测试范围（12个模型）
+| 模型 | 状态 |
+|------|------|
+| deepseek/deepseek-chat | ✅ 可用（收费）|
+| minimax-portal/MiniMax-Text-01 | ❌ 无余额 |
+| minimax-portal/MiniMax-Large | ❌ 无余额 |
+| minimax-portal/MiniMax-Small | ❌ 无余额 |
+| chengmo-relay/gpt-5.4 | ✅ 可用 |
+| chengmo-relay/gpt-5.4-mini | ❌ 无权限 |
+| chengmo-relay/gpt-5.2 | ✅ 可用 |
+| chengmo-relay/gpt-5.2-codex | ❌ 超时 |
+| metapi-relay/gpt-5.4 | ❌ Invalid API key |
+| metapi-relay/MiniMax-M2.7-highspeed | ❌ Invalid API key |
+| metapi-relay/MiniMax-M2.5-highspeed | ❌ Invalid API key |
+| tokenland/MiniMax-M2.7-highspeed | ❌ 无效令牌 |
+
+**可用率: 3/12 = 25%**
+
+### 根因分析
+1. **minimax-portal** 上游账户余额耗尽（insufficient balance）
+2. **metapi-relay** 的 API Key 已失效（需要重新获取）
+3. **One API (chengmo-relay)** 公益站部分模型未开通（gpt-5.4-mini, gpt-5.2-codex）
+4. **tokenland** key 彻底失效
+
+### 新能力发现/需求
+**能力候选: 模型健康度巡检 (Model Health Checker)**
+- 输入: 无（定时触发）
+- 输出: 可用模型列表 + 异常模型列表 + 根因分析
+- 触发条件: 每天定时 / 用户主动查询
+- 价值: 
+  - 避免用户遇到"模型不能用"才发现问题
+  - 减少调试时间
+
+### 下一步行动
+1. 更新 metapi-relay API Key（从 Metapi 平台重新获取）
+2. 充值 minimax-portal 或切换到其他免费上游
+3. 在 One API 中开通 gpt-5.4-mini / gpt-5.2-codex
+
+### 结论
+**免费模型基础设施几乎全灭**。目标"成本趋近于零"面临严峻挑战。短期内 DeepSeek（付费）和 One API 的 gpt-5.4（有限）为唯二可用选项。

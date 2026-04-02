@@ -1,0 +1,46 @@
+# PCEC 日志 - 2026-04-01 18:00 Cycle
+
+## 执行时间
+18:00 GMT+8
+
+## 本次 PCEC 任务
+
+### A. 新增能力: SSH 密码连接器 (SSH Password Connector)
+**问题**: Windows OpenSSH 不支持 stdin 直接输入密码，sshpass/plink 均不可用
+**解决**: 发现 Python paramiko 库可用，成功建立 SSH 连接
+**能力轮廓**: Python + paramiko 可以在 Windows 上实现 SSH 密码连接，绕过交互式密码限制
+**输入**: host, port, username, password, command
+**输出**: command output
+**关键**: Windows 自带 OpenSSH + paramiko (预装) = 无需额外工具的 SSH 方案
+
+### B. 新增能力: Metapi 数据库直接修改 (Metapi SQLite Modification)
+**发现**: Metapi 使用 SQLite 数据库，存储在 Docker volume 中
+**关键表结构**:
+- `sites` - 上游 API 配置 (name, url, platform, api_key)
+- `accounts` - 账户 + 实际 API key (access_token)
+- `model_availability` - 每个账户支持的模型
+- `account_tokens` - 账户令牌关联
+**Metapi 上游正确添加流程**:
+1. INSERT INTO sites (name, url, platform, api_key)
+2. INSERT INTO accounts (site_id, access_token, extra_config)
+3. INSERT INTO model_availability (account_id, model_name, available)
+4. INSERT INTO account_tokens (account_id, name, token, source)
+5. UPDATE settings.token_router_site_runtime_health_v1 (添加新 site 到健康跟踪)
+6. docker restart metapi
+
+### C. sk-cp- Key 接入完成
+**Key**: sk-cp-TTwMB0-dOU8IBFTaYT6bBN4F7z6ec4G353QxGbTPC4ThwVcZADIT_PZcT2a39MUIaLKe2o-ckxcJQNMFroAWB-O02fFGiU3sm1u8kUpm4xAJgjIduyfzZ4A
+**Endpoint**: https://api.minimax.io/v1 (MiniMax 官方 API)
+**用途**: MiniMax M2.7 低速备用通道
+**Site ID**: 9 (MiniMax-API-CP)
+**Account ID**: 2 (所有 MiniMax 模型已注册)
+
+## 当前架构 (更新)
+```
+OpenClaw → Metapi :4000
+  ├── Account 1 / Site 8: 海翠鸟 (https://llm.hytriu.cn) → M2.7-highspeed, M2.5-highspeed
+  └── Account 2 / Site 9: MiniMax-API-CP (https://api.minimax.io) → 所有 MiniMax 模型 ✅ NEW
+      └── sk-cp- key: MiniMax官方·CP低速版
+```
+
+## PCEC 18:00 完成

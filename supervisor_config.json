@@ -1,0 +1,21 @@
+{
+  "supervisor": {
+    "target_agent": "agent:main:main",
+    "check_interval_minutes": 30,
+    "monitor_items": [
+      "session_active",
+      "last_activity",
+      "token_usage",
+      "model_used",
+      "task_progress"
+    ],
+    "alert_channels": [
+      "feishu_dm"
+    ],
+    "alert_thresholds": {
+      "inactive_hours": 2,
+      "high_token_usage_percent": 80,
+      "error_count": 3
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "skills": {
+    "find-skills-skill": {
+      "version": "1.0.0",
+      "installedAt": 1774913995771
+    },
+    "openclaw-skill-vetter": {
+      "version": "1.0.0",
+      "installedAt": 1774914187886
+    },
+    "xiucheng-self-improving-agent": {
+      "version": "1.0.0",
+      "installedAt": 1774914356965
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1774914536016
+    },
+    "capability-evolver-pro": {
+      "version": "1.0.2",
+      "installedAt": 1774914732860
+    },
+    "summarize-pro": {
+      "version": "1.0.0",
+      "installedAt": 1774915620444
+    },
+    "liang-tavily-search": {
+      "version": "1.0.1",
+      "installedAt": 1774916876048
+    },
+    "remind-me-pro": {
+      "version": "0.1.0",
+      "installedAt": 1774917056202
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1774917240072
+    },
+    "feishu-toolkit": {
+      "version": "1.0.0",
+      "installedAt": 1774957398427
+    },
+    "openclaw-agent-browser-clawdbot": {
+      "version": "1.0.0",
+      "installedAt": 1774917838275
+    },
+    "agent-browser-tool": {
+      "version": "1.0.0",
+      "installedAt": 1774957560251
+    },
+    "nano-pdf-1-0-0": {
+      "version": "1.0.0",
+      "installedAt": 1774957500549
+    },
+    "api-gateway": {
+      "version": "1.0.73",
+      "installedAt": 1774918209282
+    },
+    "openclaw-auto-updater": {
+      "version": "1.0.0",
+      "installedAt": 1774918439814
+    },
+    "free-ride": {
+      "version": "1.0.7",
+      "installedAt": 1774957440776
+    },
+    "ai-humanizer": {
+      "version": "2.1.0",
+      "installedAt": 1774918618270
+    },
+    "youtube-transcript-analyzer": {
+      "version": "1.0.0",
+      "installedAt": 1774918796938
+    },
+    "agentic-mcp-server-builder": {
+      "version": "0.1.0",
+      "installedAt": 1774957622434
+    },
+    "skill-creator-2": {
+      "version": "0.1.0",
+      "installedAt": 1774957679623
+    },
+    "brainstorming-design-workflow": {
+      "version": "1.0.0",
+      "installedAt": 1774919517274
+    },
+    "react-best-practices-2": {
+      "version": "0.1.0",
+      "installedAt": 1774920003162
+    },
+    "openclaw-backup": {
+      "version": "1.0.0",
+      "installedAt": 1774920416883
+    },
+    "debug-pro": {
+      "version": "1.0.0",
+      "installedAt": 1774921736022
+    },
+    "quack-code-review": {
+      "version": "1.0.0",
+      "installedAt": 1774922275996
+    },
+    "code-review-fix": {
+      "version": "1.0.0",
+      "installedAt": 1774922337349
+    },
+    "requesting-code-review": {
+      "version": "0.1.0",
+      "installedAt": 1774922396296
+    },
+    "modified-code-review": {
+      "version": "1.0.0",
+      "installedAt": 1774922461693
+    },
+    "agentic-coding": {
+      "version": "1.0.0",
+      "installedAt": 1774922701567
+    },
+    "refactor-safely": {
+      "version": "1.0.0",
+      "installedAt": 1774922829980
+    },
+    "vibe-coding": {
+      "version": "1.0.0",
+      "installedAt": 1774922882238
+    },
+    "automation-workflows": {
+      "version": "0.1.0",
+      "installedAt": 1774956976461
+    },
+    "video-frames": {
+      "version": "1.0.0",
+      "installedAt": 1774957020387
+    },
+    "image-cog": {
+      "version": "1.0.4",
+      "installedAt": 1774957140599
+    },
+    "feishu-memory-recall": {
+      "version": "2.0.0",
+      "installedAt": 1774957200959
+    },
+    "ddg-web-search": {
+      "version": "1.0.0",
+      "installedAt": 1774985314149
+    },
+    "browser-automation-cdp": {
+      "version": "1.0.0",
+      "installedAt": 1774985333959
+    },
+    "information-extraction": {
+      "version": "1.0.0",
+      "installedAt": 1774985822156
+    },
+    "adaptive-reasoning": {
+      "version": "1.0.0",
+      "installedAt": 1774985824615
+    },
+    "thinking-partner": {
+      "version": "1.0.0",
+      "installedAt": 1774985826948
+    },
+    "deep-thinking": {
+      "version": "1.0.0",
+      "installedAt": 1774985829440
+    },
+    "reasoning-answer": {
+      "version": "0.1.0",
+      "installedAt": 1774985831918
+    },
+    "thinking-frameworks": {
+      "version": "1.0.0",
+      "installedAt": 1774985837323
+    },
+    "structure-thinking": {
+      "version": "1.0.0",
+      "installedAt": 1774985840307
+    },
+    "problem-solving-methodology": {
+      "version": "0.1.1",
+      "installedAt": 1774985842883
+    },
+    "docker-essentials": {
+      "version": "1.0.0",
+      "installedAt": 1775020988967
+    },
+    "self-hosted-ai": {
+      "version": "1.0.0",
+      "installedAt": 1775020993199
+    },
+    "3x-ui-vpn-setup": {
+      "version": "1.0.0",
+      "installedAt": 1775021040035
+    },
+    "clash-vpn": {
+      "version": "1.0.0",
+      "installedAt": 1775021043139
+    },
+    "vps": {
+      "version": "1.0.0",
+      "installedAt": 1775021047490
+    },
+    "openclaw-model-switch-2": {
+      "version": "0.1.3",
+      "installedAt": 1775021402261
+    },
+    "self-improving-agent-pro": {
+      "version": "1.0.2",
+      "installedAt": 1775031901086
+    },
+    "qmd-cli": {
+      "version": "1.1.0",
+      "installedAt": 1775100072599
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Metapi Admin Token: EUYjbqByO2lLVFVRTrt2Uf8tDb2GnpzLg9yPQj9h0Zs\nMetapi Proxy Token: YvKNiwC7Ey5PDEZdKSxH0_WnyRrzbE1dwJL9T0_u4Go\nDashboard URL: http://38.165.43.138:4000\n
